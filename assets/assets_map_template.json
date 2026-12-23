@@ -1,0 +1,12 @@
+{
+  "schema": "g01-series-assets-map/v1",
+  "assets": {
+    "sample_tube": {
+      "name": "sample_tube",
+      "source": "sample_tube.svg",
+      "symbol_id": "unified-asset-sample_tube",
+      "targets": ["sample_tube"],
+      "count": null
+    }
+  }
+}

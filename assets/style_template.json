@@ -1,0 +1,36 @@
+{
+  "schema": "g01-series-style-config/v1",
+  "style_spec": {
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f4f7fb",
+      "border": "#cbd5e1",
+      "text": "#1e293b",
+      "muted": "#64748b",
+      "grid": "#e2e8f0",
+      "primary": "#2563eb",
+      "secondary": "#0d9488",
+      "accent": "#f59e0b",
+      "danger": "#dc2626",
+      "success": "#16a34a",
+      "icon": "#334155"
+    },
+    "typography": {
+      "family": "Arial, Helvetica, sans-serif",
+      "title_size": 18.0,
+      "body_size": 13.0,
+      "small_size": 10.0,
+      "title_weight": "700",
+      "body_weight": "400"
+    },
+    "line": {"width": 2.4, "thin_width": 1.2, "cap": "round", "join": "round", "dash": ""},
+    "shape": {"radius": 8.0, "fill_opacity": 1.0, "stroke_opacity": 1.0},
+    "icon": {"stroke": "#334155", "fill": "#f4f7fb", "stroke_width": 1.8}
+  },
+  "color_map": {},
+  "font_map": {},
+  "size_map": {},
+  "width_map": {},
+  "retained_terms": [],
+  "reuse_instructions": "Load style_spec and color_map; apply the same semantic slots, font family, size ladder, stroke widths and asset symbol IDs to every newly added or replaced figure before exporting SVG and PNG."
+}
